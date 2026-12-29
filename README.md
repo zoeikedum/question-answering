@@ -1,33 +1,33 @@
-<div align="center">
+<# Nova AI
 
-# ✨ Nova AI ✨
+A chatbot that answers questions and can use your own files as context.
 
-### Your friendly question and answer chatbot 🤖💬
+**Live demo:** https://question-answering-h6cxjyv8wp2o9ru4ksatuy.streamlit.app/
 
-[![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://question-answering-h6cxjyv8wp2o9ru4ksatuy.streamlit.app/)
+## Features
 
-**👉 [Chat with Nova now](https://question-answering-h6cxjyv8wp2o9ru4ksatuy.streamlit.app/) 👈**
+- Chat interface that remembers the conversation
+- Accepts PDF, DOCX, TXT, MD and CSV files, or pasted notes
+- Three answer styles: Balanced, Simple and Detailed
+- Chat history for the current session
+- Option to download a chat
 
-</div>
+## How it works
 
----
+The app sends your question, the conversation and any files or notes to Google's Gemini model through its API, then displays the answer as it arrives. Gemini is a pretrained model, so no training was done for this project.
 
-## 🚀 What Nova can do
+## Built with
 
-| | Feature |
-|---|---|
-| 💬 | Chat with you and remember the conversation |
-| 📂 | Read your PDF, DOCX, TXT, MD and CSV files |
-| 🎨 | Answer in 3 styles: Balanced, Simple or Detailed |
-| 🕘 | Keep a chat history while the page is open |
-| ⬇️ | Let you download your chat |
+- Python
+- Streamlit
+- Google Gemini API
 
-## 🧪 Try asking
+## Limitations
 
-- "Explain how the internet works"
-- "Give me 3 quiz questions"
-- "Help me write an email to my lecturer"
+Answers can be wrong, so check important information. Chat history is lost when the page is refreshed. Do not upload sensitive files.
 
-## 🛠️ Built with
+## Author
+
+Ikedum Zoe C.
 
 🐍 **Python** · 🎈 **Streamlit** · 🧠 **Google Gemini** (pretrained model, used through its API)

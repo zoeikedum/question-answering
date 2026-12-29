@@ -1,7 +1,7 @@
 import streamlit as st
 from google import genai
 
-MODEL = "gemini-3.8-flash"
+MODEL = "gemini-3.5-flash-lite"
 
 st.set_page_config(page_title="Question and Answer")
 st.title("Question and Answer")

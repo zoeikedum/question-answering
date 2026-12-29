@@ -1,9 +1,33 @@
-# Nova AI: Question and Answer
+<div align="center">
 
-A chatbot that answers questions and can read uploaded files.
+# ✨ Nova AI ✨
 
-**Live link:** https://question-answering-h6cxjyv8wp2o9ru4ksatuy.streamlit.app/
+### Your friendly question and answer chatbot 🤖💬
 
-**Model:** Google Gemini (pretrained), used through the Gemini API
+[![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://question-answering-h6cxjyv8wp2o9ru4ksatuy.streamlit.app/)
 
-**Built with:** Python and Streamlit
+**👉 [Chat with Nova now](https://question-answering-h6cxjyv8wp2o9ru4ksatuy.streamlit.app/) 👈**
+
+</div>
+
+---
+
+## 🚀 What Nova can do
+
+| | Feature |
+|---|---|
+| 💬 | Chat with you and remember the conversation |
+| 📂 | Read your PDF, DOCX, TXT, MD and CSV files |
+| 🎨 | Answer in 3 styles: Balanced, Simple or Detailed |
+| 🕘 | Keep a chat history while the page is open |
+| ⬇️ | Let you download your chat |
+
+## 🧪 Try asking
+
+- "Explain how the internet works"
+- "Give me 3 quiz questions"
+- "Help me write an email to my lecturer"
+
+## 🛠️ Built with
+
+🐍 **Python** · 🎈 **Streamlit** · 🧠 **Google Gemini** (pretrained model, used through its API)

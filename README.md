@@ -1,4 +1,4 @@
-<# Nova AI
+# Nova AI
 
 A chatbot that answers questions and can use your own files as context.
 
